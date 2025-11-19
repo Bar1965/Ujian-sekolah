@@ -1,0 +1,152 @@
+/* Reset & Base */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6fa;
+  color: #333;
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Header Navbar */
+.navbar {
+  background-color: #2563eb;
+  padding: 15px 0;
+  color: white;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.logo span {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.menu a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.menu a:hover {
+  color: #f4f6fa;
+}
+
+/* Dashboard Box */
+.dashboard-box {
+  background-color: #ffffff;
+  padding: 30px;
+  border-left: 6px solid #2563eb;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.dashboard-box h2 {
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+/* Card */
+.card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin: 20px;
+}
+
+.card h3 {
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+/* Mapel Box */
+.mapel-box {
+  margin-bottom: 40px;
+}
+
+.mapel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3b82f6;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px 8px 0 0;
+}
+
+.mapel-header h3 {
+  margin: 0;
+}
+
+.btn-add {
+  background-color: white;
+  color: #2563eb;
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-add:hover {
+  background-color: #f4f6fa;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+table th, table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+table th {
+  background-color: #f4f6fa;
+  color: #2563eb;
+}
+
+.edit, .hapus {
+  margin-right: 10px;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.edit:hover, .hapus:hover {
+  color: #3b82f6;
+}
+
+/* Footer */
+.footer {
+  background-color: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}

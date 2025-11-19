@@ -1,0 +1,35 @@
+[28-Sep-2025 04:57:25 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ragu' in 'field list' in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php:67
+Stack trace:
+#0 D:\xampp\htdocs\UjianOnline\api\api-get-soal.php(67): mysqli_query(Object(mysqli), 'SELECT jawaban,...')
+#1 {main}
+  thrown in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php on line 67
+[28-Sep-2025 04:57:47 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ragu' in 'field list' in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php:85
+Stack trace:
+#0 D:\xampp\htdocs\UjianOnline\api\api-get-soal.php(85): mysqli_query(Object(mysqli), 'SELECT jawaban,...')
+#1 {main}
+  thrown in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php on line 85
+[28-Sep-2025 04:58:16 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ragu' in 'field list' in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php:85
+Stack trace:
+#0 D:\xampp\htdocs\UjianOnline\api\api-get-soal.php(85): mysqli_query(Object(mysqli), 'SELECT jawaban,...')
+#1 {main}
+  thrown in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php on line 85
+[28-Sep-2025 05:01:07 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ragu' in 'field list' in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php:87
+Stack trace:
+#0 D:\xampp\htdocs\UjianOnline\api\api-get-soal.php(87): mysqli_query(Object(mysqli), 'SELECT jawaban,...')
+#1 {main}
+  thrown in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php on line 87
+[28-Sep-2025 05:03:56 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ragu' in 'field list' in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php:94
+Stack trace:
+#0 D:\xampp\htdocs\UjianOnline\api\api-get-soal.php(94): mysqli_query(Object(mysqli), 'SELECT jawaban,...')
+#1 {main}
+  thrown in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php on line 94
+[28-Sep-2025 05:04:12 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ragu' in 'field list' in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php:94
+Stack trace:
+#0 D:\xampp\htdocs\UjianOnline\api\api-get-soal.php(94): mysqli_query(Object(mysqli), 'SELECT jawaban,...')
+#1 {main}
+  thrown in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php on line 94
+[28-Sep-2025 05:22:35 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ragu' in 'field list' in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php:101
+Stack trace:
+#0 D:\xampp\htdocs\UjianOnline\api\api-get-soal.php(101): mysqli_query(Object(mysqli), 'SELECT jawaban,...')
+#1 {main}
+  thrown in D:\xampp\htdocs\UjianOnline\api\api-get-soal.php on line 101

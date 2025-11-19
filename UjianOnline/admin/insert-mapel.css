@@ -1,0 +1,109 @@
+/* style2.css */
+
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Container utama */
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Judul */
+.container h2 {
+  font-size: 24px;
+  margin-bottom: 25px;
+  color: #003366;
+  text-align: center;
+}
+
+.container h2 i {
+  margin-right: 8px;
+  color: #0066cc;
+}
+
+/* Form */
+.form-card label {
+  display: block;
+  font-weight: 600;
+  margin: 15px 0 8px;
+  color: #444;
+}
+
+.form-card label i {
+  margin-right: 6px;
+  color: #0066cc;
+}
+
+/* Input & Select */
+.form-card input, 
+.form-card select {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+  border-color: #0066cc;
+  box-shadow: 0 0 6px rgba(0,102,204,0.3);
+}
+
+/* Tombol */
+.btn-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  background: #0066cc;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.btn-submit i {
+  margin-right: 6px;
+}
+
+.btn-submit:hover {
+  background: #005bb5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+  .container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .container h2 {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,190 @@
+body {
+    background: linear-gradient(135deg, #f4f6f8, #e9edf3);
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+/* Terapkan ke container */
+.container {
+    width: 100%;
+    max-width: 600px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    color: #333;
+    transition: 0.4s ease;
+    transform: scale(1);
+    animation: fadeInUp 0.8s ease-out, zoomIn 0.6s ease-out;
+}
+
+/* Untuk teks h2 masuk halus */
+.container h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #2563eb;
+    font-weight: 700;
+    position: relative;
+    animation: fadeInUp 1s ease;
+}
+
+/* Untuk paragraf masuk bergiliran */
+.container p {
+    font-size: 16px;
+    margin: 8px 0;
+    padding: 10px 14px;
+    background: #f9fbfc;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    transition: 0.3s;
+    animation: fadeInUp 0.9s ease;
+}
+
+.container:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.container h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #2563eb;
+    font-weight: 700;
+    position: relative;
+}
+
+.container h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: #2563eb;
+    margin: 8px auto 0;
+    border-radius: 6px;
+    animation: slideIn 1s ease;
+}
+
+
+.container p:hover {
+    background: #eaf1ff;
+    transform: translateX(4px);
+}
+
+.container p[style*="color:red"] {
+    background: #ffeaea;
+    color: #d32f2f !important;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    animation: shake 0.4s ease-in-out;
+}
+
+.container i.fas {
+    margin-right: 8px;
+    color: #2563eb;
+    vertical-align: middle;
+}
+
+form {
+    margin-top: 20px;
+    text-align: center;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+}
+
+form input[type="text"] {
+    padding: 12px 15px;
+    width: 95%;
+    border-radius: 10px;
+    border: 2px solid #e5e7eb;
+    background: #fff;
+    color: #333;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: inset 2px 2px 5px rgba(0,0,0,0.05),
+                inset -2px -2px 5px rgba(255,255,255,0.7);
+}
+
+form input[type="text"]:focus {
+    border-color: #2563eb;
+    background: #f0f7ff;
+    box-shadow: 0 0 6px rgba(37, 99, 235, 0.5);
+    transform: scale(1.02);
+}
+
+.btn-ujian {
+    display: inline-block;
+    margin-top: 25px;
+    background: linear-gradient(135deg, #2563eb, #0056b3);
+    color: #fff;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.btn-ujian i {
+    margin-right: 6px;
+}
+
+.btn-ujian:hover {
+    background: linear-gradient(135deg, #1d4ed8, #003d80);
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+/* Animations */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-5px); }
+    40%, 80% { transform: translateX(5px); }
+}
+
+@keyframes slideIn {
+    from { width: 0; }
+    to { width: 50px; }
+}
+
+/* Animasi masuk */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+

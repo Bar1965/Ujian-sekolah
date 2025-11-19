@@ -1,0 +1,261 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #f4f6fa;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #2563eb;
+  color: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  animation: fadeDown 0.7s ease;
+}
+
+.navbar .container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.logo img {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.logo span {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 2px;
+  width: 0%;
+  background: white;
+  transition: width 0.3s ease-in-out;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+nav a:hover {
+  color: #cbd5e0;
+  transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #3b82f6, #2563eb);
+  padding: 100px 20px;
+  color: white;
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  animation: slideUp 1s ease;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.hero-buttons .btn {
+  padding: 12px 24px;
+  margin: 5px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: white;
+  color: #2563eb;
+}
+
+.btn-primary:hover {
+  background-color: #dbeafe;
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.btn-secondary {
+  background-color: #f3f4f6;
+  color: #1e40af;
+}
+
+.btn-secondary:hover {
+  background-color: #e5e7eb;
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Info Section */
+.info, .guide {
+  padding: 60px 20px;
+  background-color: #ffffff;
+  text-align: center;
+  animation: fadeIn 1.2s ease;
+}
+
+.info h3, .guide h3 {
+  font-size: 26px;
+  color: #2563eb;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.info h3::after, .guide h3::after {
+  content: '';
+  width: 60px;
+  height: 3px;
+  background: #2563eb;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 3px;
+  animation: growLine 1s ease forwards;
+}
+
+.info p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 16px;
+}
+
+/* Panduan List */
+.guide ul {
+  list-style: decimal inside;
+  max-width: 600px;
+  margin: 20px auto;
+  text-align: left;
+  color: #374151;
+  font-size: 16px;
+  line-height: 1.8;
+  padding: 20px;
+  border-left: 4px solid #2563eb;
+  background: #f9fafb;
+  border-radius: 8px;
+  animation: fadeIn 1.5s ease;
+}
+
+/* Footer */
+.footer {
+  background-color: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes slideUp {
+  from {opacity: 0; transform: translateY(40px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeDown {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes growLine {
+  from {width: 0;}
+  to {width: 60px;}
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .navbar .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .hero-buttons .btn {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .info h3, .guide h3 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 60px 15px;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,130 @@
+body {
+      font-family: Arial;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      padding: 40px;
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      transition: transform .2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card i {
+      font-size: 40px;
+      margin-bottom: 10px;
+      color: #9a742c;
+    }
+    .card h3 {
+      margin: 10px 0;
+      font-size: 22px;
+      color: #444;
+    }
+    .card p {
+      font-size: 18px;
+      color: #666;
+    }
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 230px;
+    height: 100%;
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 20px 0;
+    transition: width 0.3s;
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ecf0f1;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+.sidebar ul li a i {
+    font-size: 16px;
+    padding: 15px;
+}
+
+.sidebar ul li a:hover, .sidebar ul li a.active {
+    background: #34495e;
+    padding: 10px;
+    border-left: 4px solid #3498db;
+    color: #3498db;
+}
+
+.main-content {
+    margin-left: 230px;
+    padding: 20px 30px;
+    background: #f4f6f8;
+    min-height: 100vh;
+    transition: margin-left 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 70px;
+    }
+
+    .sidebar h2 {
+        display: none;
+    }
+
+    .sidebar ul li a {
+        justify-content: center;
+        padding: 12px;
+    }
+
+    .sidebar ul li a span {
+        display: none
+    }
+
+    .main-content {
+        margin-left: 70px;
+    }
+}

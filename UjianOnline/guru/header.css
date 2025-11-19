@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  background-color: #f5f5f5;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  background-color: #2c3e50;
+  color: white;
+  padding: 10px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Jarak antara gambar dan teks */
+}
+
+.logo img {
+  width: 50px;       /* Ukuran logo */
+  height: 50px;      /* Bisa disesuaikan */
+  object-fit: contain;
+  border-radius: 8px; /* Opsional: bikin sudut membulat */
+}
+
+.logo span {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;       /* Sesuaikan dengan warna navbar */
+}
+
+
+.navbar .menu a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  padding: 20px;
+  margin-top: 10px;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 4px;
+  color: #fff;
+}
+
+.menu a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #fff;
+    transition: width 0.3s ease;
+}
+
+
+.navbar .menu a:hover {
+    color: #fff;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+  .logo img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .logo span {
+    font-size: 1rem;
+  }
+}
+

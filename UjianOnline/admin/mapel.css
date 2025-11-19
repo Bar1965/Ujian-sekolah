@@ -1,0 +1,90 @@
+/* ====== Global Table Style ====== */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.table thead {
+  background: #0066cc;
+  color: #ffffff;
+}
+
+.table thead th {
+  padding: 14px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background 0.3s ease;
+}
+
+.table tbody tr:hover {
+  background: #f5f7fa;
+}
+
+.table tbody td {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #374151;
+  vertical-align: middle;
+}
+
+.table tbody td i {
+  margin-right: 6px;
+  color: #2563eb;
+}
+
+/* ====== Buttons ====== */
+
+/* ====== Buttons ====== */
+a {
+  color: inherit !important;
+  text-decoration: none;
+}   
+
+.table .tombol-edit, 
+.table .tombol-hapus {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  margin: 0 4px;
+}
+
+.tombol-edit {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.tombol-edit:hover {
+  background: #1e4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.tombol-hapus {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.tombol-hapus:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(239, 68, 68, 0.3);
+}
+
+/* ====== Animasi Fade-in ====== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
